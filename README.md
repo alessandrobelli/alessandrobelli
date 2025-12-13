@@ -1,5 +1,4 @@
 ## Current Projects
-- 🔭 Working on [COMai](https://comai.space/en/members/alessandro-belli/) - Tools and resources for researchers in the COMAI (Multimodal AI Literacy) project.
 - 🔫 Implementing shooting techniques in C++. [Here is the repository](https://github.com/alessandrobelli/TPS-Study) and [here is the article about it](https://alessandrobelli.it/creating-fortnite-shooting-cpp/).
 - 🔭 Mastering Low level C++ memory managament, with a focus on Game Development.
 
