@@ -1,21 +1,20 @@
-## Current Projects
-- 🔫 Implementing shooting techniques in C++. [Here is the repository](https://github.com/alessandrobelli/TPS-Study) and [here is the article about it](https://alessandrobelli.it/creating-fortnite-shooting-cpp/).
-- 🔭 Mastering Low level C++ memory managament, with a focus on Game Development.
+## Backend & Web
 
-## Upcoming Projects
-- 🌱 Revisiting std::vector, std::map, std::unordered_map, and std::list in C++. 
+- 🔴 [OpenQDA](https://github.com/openqda/openqda), free open collaborative qualitative data analysis platform built at the University of Bremen, funded by the German Research Foundation (DFG). First author on the software citation.
+- 🔴 [MeSort](https://github.com/zemki/mesort/), web based sorting task platform for media research.
+- 🔴 [MeTag](https://github.com/zemki/metag) & [MeTag Analyze](https://github.com/zemki/metag-analyze/), media diary research tools.
 
-## Past Projects
-- 🔴 [OpenQDA](https://github.com/openqda/openqda) - Free open collaborative qualitative data analysis software
-- 🔴 [MeSort](https://github.com/zemki/mesort/)
-- 🔴 [MeTag](https://github.com/zemki/metag) & [MeTag Analyze](https://github.com/zemki/metag-analyze/)
-- 🔴 My [website](https://alessandrobelli.it) which has a custom Ghost theme.
-- [Ticker Farm](https://github.com/alessandrobelli/FarmingThemeDTJ36) - 3D top down farming game made in 36 hours for the [🍯Devs That Jam 36-hour Challenge #14 Game Jam](https://itch.io/jam/dtj36-14/rate/3589696).
-- [Clumsy Looter](https://pakle.itch.io/clumsy-looter) - a game about following a guy that is trying to loot stuff (Turn Based combat in Unity).
-- [End Of Time](https://pakle.itch.io/end-of-time) - 2D spaceship game in Unity.
+## Game Development
+
+- 🎒 [InventoryPluginUE5](https://github.com/alessandrobelli/InventoryPluginUE5), modular multiplayer inventory system in C++: fragment based items, drag and drop grid UI, equipment slots, full network replication.
+- 🎮 [Nesho](https://pakle.itch.io/nesho), physics based ARPG combat prototype, solo build. Unreal Engine 5, C++.
+- 🔫 [TPS-Study](https://github.com/alessandrobelli/TPS-Study), third person shooter mechanics in C++: aiming, recoil, projectile physics, hit registration. [Write up here.](https://alessandrobelli.it/creating-fortnite-shooting-cpp/)
+- Game jams: [Ticker Farm](https://github.com/alessandrobelli/FarmingThemeDTJ36), [Clumsy Looter](https://pakle.itch.io/clumsy-looter), [End Of Time](https://pakle.itch.io/end-of-time)
 
 ## Contact
-- 📫 Reach me on [Linkedin](https://www.linkedin.com/in/alessandrobelli90/).
+
+- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/alessandrobelli90/).
+- 🌐 Or through [alessandrobelli.dev](https://alessandrobelli.dev).
 
 ## Technologies & Tools
 ![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white)
