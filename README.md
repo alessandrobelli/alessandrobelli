@@ -24,6 +24,6 @@
 
 **Game Development:** C++, Unreal Engine 5, Blueprint
 
-**Infrastructure:** Docker, DigitalOcean, Redis, Linux server administration
+**Infrastructure:** Linux server administration, Apache, Docker, CI/CD, Microservices, Cloudflare Workers, Redis, DigitalOcean, Git
 
 ![Profile Views](https://komarev.com/ghpvc/?username=alessandrobelli)
